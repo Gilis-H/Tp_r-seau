@@ -1,0 +1,5 @@
+! SUPPRESSION D'UNE ACL (11)
+en
+conf t
+    no access-list 11
+ex
