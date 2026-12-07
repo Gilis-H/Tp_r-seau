@@ -5,3 +5,27 @@ conf t
     access-list 1 permit any
 ex
 show access-lists
+ex
+
+! PLACER ACL DANS UNE INTERFACE R2
+en
+conf t
+    interface GigabitEthernet0/0
+        ip access-group 1 out
+ex
+
+! CONFIGURER ET APPLIQUER UN ACL STANDART NUMEROTEE SUR R3
+en
+conf t
+    access-list 1 deny 192.168.10.0 0.0.0.255
+    access-list 1 permit any
+ex
+show access-lists
+ex
+
+! PLACER ACL DANS UNE INTERFACE R3
+en
+conf t
+    interface GigabitEthernet0/0
+        ip access-group 1 out
+ex
